@@ -119,7 +119,6 @@ Cybersecurity Enthusiast | Ethical Hacker | B.Tech IT Student
 
 ## 📚 Currently Learning
 
-```text
 Cybersecurity → Web Security → Bug Bounty
 Python → Flask → REST APIs
 Networking → Packet Analysis → Threat Detection
