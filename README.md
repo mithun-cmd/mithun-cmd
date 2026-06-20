@@ -6,116 +6,132 @@
 
 </div>
 
+# 👋 Hello, I'm Mithun Selva M S
+
+Cybersecurity Enthusiast | Ethical Hacker | B.Tech IT Student
+
 ---
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+## 🚀 About Me
 
-```python
-class MithunSelva:
+- 🎓 B.Tech Information Technology student at **KCG College of Technology**
+- 🔐 Passionate about Cybersecurity, Ethical Hacking and Bug Bounty Hunting
+- 🛡️ Building real-world cybersecurity tools and security automation projects
+- 🌱 Currently learning Advanced Web Security, XDR and Frontend Development
+- ⚡ Love solving labs on PortSwigger and Hack The Box
 
-    def __init__(self):
-        self.name = "Mithun Selva M S"
-        self.location = "Tamil Nadu, India"
-        self.degree = "B.Tech Information Technology"
-        self.college = "KCG College of Technology"
+---
 
-        self.stack = [
-            "Python",
-            "SQL",
-            "JavaScript",
-            "Flask",
-            "REST APIs",
-            "MySQL"
-        ]
+## 💻 Tech Stack
 
-        self.currently_learning = [
-            "Advanced Cybersecurity",
-            "Bug Bounty Hunting",
-            "Web Application Security",
-            "Frontend Development"
-        ]
+### Languages
 
-    def fun_fact(self):
-        return "I love building real-world cybersecurity tools."
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-    def motto(self):
-        return "Secure. Learn. Build. Repeat."
-💻 Tech Stack
-Languages
+### Frameworks & Libraries
 
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=fastapi&logoColor=white)
 
+### Cybersecurity Tools
 
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-00457C?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
+### Databases
 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-Frameworks & Libraries
+### Tools
 
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
+---
 
+## 🚀 Featured Projects
 
-Cybersecurity Tools
+| Project | Stack | Highlights |
+|----------|-------|------------|
+| **CampusNet Sentinel XDR** | Python, Flask, SQLite, SocketIO | Real-time XDR platform with live device discovery, risk scoring and centralized monitoring |
+| **WebAuditX** | Python, Flask, ReportLab | Web vulnerability scanner with PDF reporting and dashboard |
+| **Mini Intrusion Detection System (IDS)** | Python, Scapy, Flask | Real-time IDS detecting ICMP floods and port scanning attacks |
+| **Library Management System** | MySQL, SQL | Complete DBMS mini project with procedures and triggers |
 
+---
 
+## 📊 GitHub Stats
 
+<div align="center">
 
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mithun-cmd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
 
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mithun-cmd&layout=compact&theme=tokyonight&hide_border=true"/>
 
+</div>
 
+---
 
+## 🔥 GitHub Streak
 
+<div align="center">
 
-Databases
+<img src="https://streak-stats.demolab.com?user=mithun-cmd&theme=tokyonight-duo&hide_border=true"/>
 
-Tools
+</div>
 
+---
 
+## 📈 Contribution Graph
 
+<div align="center">
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mithun-cmd&theme=tokyo-night&hide_border=true"/>
 
+</div>
 
-📊 GitHub Stats
-<div align="center"> <a href="https://github.com/mithun-cmd"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mithun-cmd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/> </a> <a href="https://github.com/mithun-cmd"> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mithun-cmd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/> </a> </div>
-🔥 GitHub Streak
-<div align="center"> <img src="https://streak-stats.demolab.com?user=mithun-cmd&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10"/> </div>
-📈 Contribution Graph
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=mithun-cmd&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/> </div>
-🏆 GitHub Trophies
-<div align="center"> <img src="https://github-profile-trophy.vercel.app/?username=mithun-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/> </div>
-💼 Practical Cybersecurity Experience
-<details> <summary><b>Hands-on Cybersecurity Labs & Platforms</b></summary>
+---
 
-Hack The Box PortSwigger Web Security Academy Burp Suite Wireshark Nmap
+## 🏆 GitHub Trophies
 
-Solving real-world labs on Hack The Box and PortSwigger.
-Performing web application security assessments.
-Conducting reconnaissance and service enumeration.
-Analyzing network traffic using Wireshark.
-Practicing OWASP Top 10 vulnerabilities and exploitation techniques.
-</details>
-🚀 Featured Projects
-Project	Stack	Highlights
-CampusNet Sentinel XDR	Python, Flask, SQLite, SocketIO	Real-time XDR platform with live device discovery, risk scoring, port scanning and centralized dashboard
-WebAuditX	Python, Flask, ReportLab	Web vulnerability scanner detecting XSS, SQLi and misconfigurations with PDF reporting
-Mini Intrusion Detection System (IDS)	Python, Scapy, Flask	Real-time IDS detecting ICMP floods and port scanning attacks
-🏅 Achievements
-🏆	Achievement	Details
-🛡️	Cybersecurity Labs	Actively solving labs on PortSwigger and Hack The Box
-🔍	Security Research	Building custom cybersecurity tools using Python
-💻	Projects	Developed multiple security-focused projects and scanners
-🎓 Education
-Degree	Institution	Year	Score
-B.Tech Information Technology	KCG College of Technology	2024 - 2028	CGPA: 8.2
-📚 Currently Learning
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=mithun-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7"/>
+
+</div>
+
+---
+
+## 🏅 Achievements
+
+- 🛡️ Actively solving PortSwigger Web Security Academy labs
+- 🔍 Exploring Hack The Box machines and cybersecurity challenges
+- 💻 Building practical cybersecurity tools using Python
+- 📚 Continuously learning ethical hacking and security engineering
+
+---
+
+## 📚 Currently Learning
+
+```text
 Cybersecurity → Web Security → Bug Bounty
 Python → Flask → REST APIs
 Networking → Packet Analysis → Threat Detection
 Frontend → HTML → CSS → JavaScript
-🌐 Connect With Me
+
+---
+
+## 🌐 Connect With Me
 <p align="center">
 
 <a href="https://github.com/mithun-cmd">GitHub</a> •
-<a href="https://www.linkedin.com/in/mithun-cmd">LinkedIn</a> •
-<a href="mailto:mithunoffc@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/mithun-cmd">LinkedIn</a>
 
 </p> <div align="center">
 
