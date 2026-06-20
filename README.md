@@ -15,7 +15,7 @@ Cybersecurity Enthusiast | Ethical Hacker | B.Tech IT Student
 ## 🚀 About Me
 
 - 🎓 B.Tech Information Technology student at **KCG College of Technology**
-- 🔐 Passionate about Cybersecurity, Ethical Hacking and Bug Bounty Hunting
+- 🔐 Passionate about Cybersecurity, Penetration Testing and Bug Bounty Hunting
 - 🛡️ Building real-world cybersecurity tools and security automation projects
 - 🌱 Currently learning Advanced Web Security, XDR and Frontend Development
 - ⚡ Love solving labs on PortSwigger and Hack The Box
@@ -98,16 +98,6 @@ Cybersecurity Enthusiast | Ethical Hacker | B.Tech IT Student
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mithun-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7"/>
-
-</div>
-
----
-
 ## 🏅 Achievements
 
 - 🛡️ Actively solving PortSwigger Web Security Academy labs
@@ -119,10 +109,10 @@ Cybersecurity Enthusiast | Ethical Hacker | B.Tech IT Student
 
 ## 📚 Currently Learning
 
-Cybersecurity → Web Security → Bug Bounty
-Python → Flask → REST APIs
-Networking → Packet Analysis → Threat Detection
-Frontend → HTML → CSS → JavaScript
+- Cybersecurity → Web Security → Bug Bounty
+- Python → Flask → REST APIs
+- Networking → Packet Analysis → Threat Detection
+- Frontend → HTML → CSS → JavaScript
 
 ---
 
@@ -134,4 +124,4 @@ Frontend → HTML → CSS → JavaScript
 
 </p> <div align="center">
 
-</div> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/> ```
+</div> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/> 
